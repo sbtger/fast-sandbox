@@ -1,0 +1,21 @@
+internal/dataplane/sandboxproxy/proxy.go
+  s_8435d39cf1b3a2::t_4a29be8d814ec4 22-26,114
+internal/dataplane/sandboxproxy/proxy_test.go
+  s_8435d39cf1b3a2::t_63061067281c7a 7,12,73-80,109-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612172125.163",
+  "base_commit_sha": "7995ea5c0c147963c5c88f28c3fdb74519fb5829",
+  "prompts": {},
+  "sessions": {
+    "s_8435d39cf1b3a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28813-f0f5-77a0-99ea-8af8ff83d38c",
+        "model": "unknown"
+      },
+      "human_author": "pennzhangpeng <pennzhangpeng@didiglobal.com>"
+    }
+  }
+}
