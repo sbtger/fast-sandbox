@@ -1,0 +1,21 @@
+internal/dataplane/auth/credential.go
+  s_5d9288565b3b5e::t_6ad71b4ce912aa 190-206
+internal/dataplane/sandboxproxy/proxy.go
+  s_5d9288565b3b5e::t_63916f93cf9d1f 152,154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "415bef60ae039049bd9f87bbc8ffc3ec1bbe2cc4",
+  "prompts": {},
+  "sessions": {
+    "s_5d9288565b3b5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c5d1-9ebe-73d3-9482-301b9446b4ad",
+        "model": "unknown"
+      },
+      "human_author": "pennzhangpeng <pennzhangpeng@didiglobal.com>"
+    }
+  }
+}
